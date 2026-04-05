@@ -1,0 +1,1106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary2) transparent;
+}
+
+body::-webkit-scrollbar {
+    width: 6px;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: var(--primary2);
+    border-radius: 50px;
+}
+
+:root {
+    --bg: #0a0a0f;
+    --surface: #13131a;
+    --surface2: #1c1c27;
+    --surface3: #252535;
+    --primary: #7c6dfa;
+    --primary2: #a78bfa;
+    --accent: #f97316;
+    --accent2: #fb923c;
+    --green: #22d3a0;
+    --pink: #f472b6;
+    --text: #f1f0ff;
+    --text2: #a09db8;
+    --text3: #5a5770;
+    --border: #2a2838;
+    --border2: #3d3a55;
+    --glow: rgba(124, 109, 250, 0.25);
+}
+
+.body-1 {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Syne', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.badge {
+    background: rgba(124, 109, 250, 0.12);
+    margin-top: 50px;
+    padding: 5px 20px;
+    color: var(--primary2);
+    border-radius: 100px;
+    border: 1px solid rgba(124, 109, 250, 0.3);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    box-shadow: #7c6dfa;
+    display: flex;
+    gap: 10px;
+
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--green);
+    margin-top: 6px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scale(1);
+        font-size: 8px;
+    }
+}
+
+.main-content {
+    text-align: center;
+    margin-top: 20px;
+    font-size: xx-large;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-family: 'Syne', sans-serif;
+}
+
+.main-content p {
+    font-size: large;
+    color: var(--text2);
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.gradient {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200%;
+    animation: animate-gradient 4s ease-in-out infinite;
+}
+
+@keyframes animate-gradient {
+    0% {
+        background-position: 25%;
+    }
+
+    50% {
+        background-position: 150%;
+    }
+
+    100% {
+        background-position: 200%;
+    }
+}
+
+.button {
+    display: flex;
+    gap: 20px;
+    margin: 10px;
+}
+
+.main-btn {
+    margin-top: 30px;
+    background: linear-gradient(135deg, var(--primary), var(--primary2));
+    color: #fff;
+    box-shadow: 0 0 40px var(--glow);
+    padding: 16px 36px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    border: none;
+    text-decoration: none;
+}
+
+.main-btn:hover {
+    background: linear-gradient(135deg, var(--primary2), var(--primary));
+    box-shadow: 0 0 20px var(--primary2);
+    scale: 1.03;
+    transition: all 0.3s ease;
+}
+
+.button-2 {
+    margin-top: 30px;
+    background: transparent;
+    color: var(--text2);
+    padding: 16px 36px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    border: 1px solid var(--border);
+    text-decoration: none;
+}
+
+.button-2:hover {
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    color: var(--text);
+    scale: 1.03;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px var(--text2);
+}
+
+.para-box {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.para-box h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary2), var(--green));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 p {
+    font-size: 13px;
+    background: var(--text3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.scroll {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-top: 20px;
+    color: var(--text2);
+    animation: scrollup-down 2s infinite;
+}
+
+@keyframes scrollup-down {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.working {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.working p {
+    color: var(--primary);
+    font-size: large;
+    margin-bottom: 10px;
+}
+
+.working h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: xx-large;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    text-align: left;
+    width: 80vw;
+    min-height: 230px;
+}
+
+.grid-box {
+    background: var(--surface2);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.box-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    color: var(--text3);
+}
+
+.box-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 10px;
+}
+
+.box-desc {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--text2);
+    line-height: 1.5;
+}
+
+.grid-box:hover {
+    background: var(--surface3);
+    transition: all 0.3s ease;
+    transform: translateY(-3px);
+    border: 2px solid var(--primary2);
+}
+
+/* 2nd page CSS styling */
+.body-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.navbar {
+    background: linear-gradient(90deg, #8e2de2, #4a00e0);
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    font-family: 'inter', sans-serif;
+    font-size: large;
+}
+
+.main-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+    min-width: 80vw;
+    font-family: 'syne', sans-serif;
+    letter-spacing: 1px;
+    font-weight: 200;
+    font-size: 14px;
+    padding: 15px;
+}
+
+.main-items h1 p {
+    color: var(--text2);
+    font-size: 15px;
+    margin-top: 10PX;
+    font-family: 'Inter', sans-serif;
+    font-weight: 100;
+    letter-spacing: 0px;
+}
+
+.education-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 20px;
+    width: 60vw;
+    margin-top: 20px;
+    min-height: 200px;
+}
+
+.box {
+    background: var(--surface2);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.box:hover {
+    background: linear-gradient(45deg, var(--surface3), var(--primary));
+    transform: translateY(-5px);
+    border: 1px solid var(--primary2);
+    box-shadow: 0 0 20px var(--primary2);
+}
+
+.fa-book {
+    background: linear-gradient(45deg, #e54646, #d4c606);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 40px;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.box:hover .fa-book {
+    background: linear-gradient(45deg, #d4c606, #e54646);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 40px;
+    padding: 10px;
+    scale: 1.1;
+}
+
+.fa-graduation-cap {
+    background: linear-gradient(45deg, #6a5af9, #22d3a0);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 40px;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.box:hover .fa-graduation-cap {
+    background: linear-gradient(45deg, #22d3a0, #6a5af9);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 40px;
+    padding: 10px;
+    scale: 1.1;
+}
+
+.fa-user-graduate {
+    background: linear-gradient(45deg, #f472b6, #fb3c78);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 40px;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.box:hover .fa-user-graduate {
+    background: linear-gradient(45deg, #fb3c78, #f472b6);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 40px;
+    padding: 10px;
+    scale: 1.1;
+}
+
+.box h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 10px 0px;
+}
+
+.box p {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--text2);
+}
+
+/* continue button classes after selections */
+.selected {
+    background: linear-gradient(45deg, var(--surface3), var(--primary));
+    transform: translateY(-5px);
+    border: 1px solid var(--primary2);
+    box-shadow: 0 0 20px var(--primary2);
+}
+
+.active {
+    background: linear-gradient(45deg, var(--surface2), var(--border2));
+    border: 1px solid var(--primary2);
+    box-shadow: 0 0 20px var(--primary2);
+    color: var(--text);
+}
+
+.ready {
+    background: linear-gradient(45deg, var(--primary), var(--accent));
+    color: #fff;
+    box-shadow: 0 0 40px var(--glow);
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    border: var(--border);
+}
+
+.page-2-btn {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 80vw;
+    margin: 10px;
+    padding: 20px;
+}
+
+/* 3rd page CSS styling */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    width: 60vw;
+    padding: 10px;
+    gap: 10px;
+    margin-top: 20px;
+    min-height: 450px;
+}
+
+.interest-box {
+    background: var(--surface2);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.interest-box:hover {
+    background: var(--surface3);
+    transform: translateY(-3px);
+    border: 1px solid var(--primary2);
+    box-shadow: 0 0 20px var(--primary2);
+}
+
+.interest-box.active {
+    border: 2px solid #6c63ff;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.interest-box i {
+    font-size: 25px;
+}
+
+.interest-box h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 5px 0px;
+}
+
+.interest-box p {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--text2);
+}
+
+.fa-microchip {
+    background: linear-gradient(45deg, #ff0101, #f606e6);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-microchip {
+    background: linear-gradient(45deg, #f606e6, #ff0101);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-flask {
+    background: linear-gradient(45deg, #3ff52b, #1339f3);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-flask {
+    background: linear-gradient(45deg, #1339f3, #3ff52b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-palette {
+    background: linear-gradient(45deg, #ff00d0, #9400f7);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-palette {
+    background: linear-gradient(45deg, #9400f7, #ff00d0);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-briefcase {
+    background: linear-gradient(45deg, #fe8787, #4a1010);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-briefcase {
+    background: linear-gradient(45deg, #4a1010, #fe8787);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-heartbeat {
+    background: linear-gradient(45deg, #f5008f, #ff8e8e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-heartbeat {
+    background: linear-gradient(45deg, #ff8e8e, #f5008f);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-chalkboard-teacher {
+    background: linear-gradient(45deg, #4103ec, #06e8f8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-chalkboard-teacher {
+    background: linear-gradient(45deg, #06e8f8, #4103ec);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-gavel {
+    background: linear-gradient(45deg, #ff8e8e, #f5008f);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-gavel {
+    background: linear-gradient(45deg, #f5008f, #ff8e8e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-pen-nib {
+    background: linear-gradient(45deg, #00ff04, #f2f2f2);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-pen-nib {
+    background: linear-gradient(45deg, #f2f2f2, #00ff04);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-calculator {
+    background: linear-gradient(45deg, #428957, #f60606);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-calculator {
+    background: linear-gradient(45deg, #f60606, #428957);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-dumbbell {
+    background: linear-gradient(45deg, #600038, #ff8e8e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-dumbbell {
+    background: linear-gradient(45deg, #ff8e8e, #600038);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-music {
+    background: linear-gradient(45deg, #0014f5, #5ae763);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-music {
+    background: linear-gradient(45deg, #5ae763, #0014f5);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.fa-tree {
+    background: linear-gradient(45deg, #c800ff, #f2f2f2);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.interest-box:hover .fa-tree {
+    background: linear-gradient(45deg, #f2f2f2, #c800ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease;
+    scale: 1.2;
+}
+
+.page-3-btn {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 70vw;
+    margin: 10px;
+    padding: 20px;
+}
+
+/* page 4 CSS styling*/
+.range-box {
+    background: var(--surface);
+    width: 50vw;
+    border-radius: 15px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    margin: 10px;
+    max-height: 120px;
+    cursor: pointer;
+}
+
+.range-box:hover {
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    color: var(--text);
+    scale: 1.02;
+    transition: all 0.3s ease;
+}
+
+.skill-level {
+    min-width: 100%;
+    height: 4px;
+    appearance: none;
+    -webkit-appearance: none;
+    background: var(--primary2);
+    cursor: pointer;
+}
+
+.range-flex {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+.range-flex h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 200;
+    color: var(--text);
+}
+
+.range-flex p {
+    font-family: 'syne', sans-serif;
+    font-size: 25px;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.range-flex h5 {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--text2);
+    font-weight: 100;
+}
+
+div h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: var(--text);
+    font-weight: 100;
+    width: 50vw;
+    text-align: left;
+    padding: 15px;
+}
+
+.check-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    width: 50vw;
+    margin: 10px;
+}
+
+.check-box label {
+    background: var(--surface);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    margin: 10px;
+    font-size: 15px;
+    font-family: 'inter', sans-serif;
+    cursor: pointer;
+}
+
+label:hover {
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    color: var(--text);
+    scale: 1.02;
+    transition: all 0.3s ease;
+}
+
+input[type="radio"] {
+    transform: scale(2);
+    margin-right: 10px;
+    accent-color: var(--primary2);
+}
+
+.page-4-btn {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 50vw;
+    margin: 10px;
+    padding: 20px;
+}
+
+/* Result page Css styling */
+.result-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80vw;
+    background: linear-gradient(135deg, #1f1f1f, #121212);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    margin: 10px;
+    text-align: center;
+    min-height: 50vh;
+}
+
+.result-container h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.result-container p {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    color: var(--text2);
+    margin-top: 20px;
+}
+
+.result-container ul li {
+    list-style: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    color: var(--text);
+    margin-top: 10px;
+    text-align: left;
+    margin-top: 20px;
+    letter-spacing: 0.5px;
+}
+
+.no-data h2 {
+    font-family: 'inter', sans-serif;
+    font-size: 50px;
+}
+
+.no-data p {
+    font-family: 'inter', sans-serif;
+    font-size: 20px;
+    padding: 50px;
+}
+
+.career-card {
+    background: var(--surface2);
+    padding: 20px;
+    border: 2px solid var(--border2);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.career-card:hover {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    scale: 1.02;
+    transition: all 0.3s;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+.best-match-badge {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    border: 1px solid var(--border);
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-family: 'syne', sans-serif;
+    font-size: 25px;
+    color: var(--text);
+    font-weight: 700;
+}
+
+.career-header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    border: 2px solid var(--border2);
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.career-box {
+    background: linear-gradient(135deg, #000000, #1c1c1c);
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid var(--border2);
+    margin-top: 10px;
+
+}
+
+.career-box p {
+    color: var(--text);
+    font-family: 'syne', sans-serif;
+    letter-spacing: 0.5px;
+    font-size: 25px;
+}
+
+.career-step {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 5px;
+
+}
+
+.career-step p {
+    margin-bottom: 17px;
+}
+
+.career-tags {
+    background: var(--surface2);
+    text-align: center;
+    padding: 10px;
+    border: 1px solid var(--border2);
+    border-radius: 15px;
+    font-family: 'Inter', sans-serif;
+    font-size: larger;
+    font-weight: 700;
+}
+
+#restartBtn {
+    margin-bottom: 40px;
+}
+
+/* Default (Desktop) */
+.container,
+.result-container {
+    width: 65vw;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .result-container,
+    .range-box,
+    .navbar,
+    .page-4-btn,
+    .interest-grid,
+    .page-3-btn,
+    .page-2-btn,
+    .main-content,
+    .button,
+    .check-box
+    {
+        width: 65vw;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .result-container,
+    .range-box,
+    .navbar,
+    .page-4-btn,
+    .interest-grid,
+    .page-3-btn,
+    .page-2-btn,
+    .main-content,
+    .button,
+    .check-box
+    {
+        width: 80vw;
+        grid-template-columns: repeat(1, minmax(60vw, 1fr));
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .range-box,
+    .navbar,
+    .page-4-btn,
+    .interest-grid,
+    .page-3-btn,
+    .page-2-btn,
+    .main-content,
+    .button,
+    .check-box
+    {
+        width: 90vw;
+        grid-template-columns: repeat(1, minmax(90vw, 1fr));
+    }
+}
+
+/* Different queries for different tags according to sizes  */
+@media (max-width: 480px) {
+    .main-content h1 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-content p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .result-container {
+        width: 95vw;
+
+    }
+}
+
+@media (max-width: 480px) {
+    .career-card {
+        width: 80vw;
+
+    }
+}
+
+@media (max-width: 480px) {
+    .best-match-badge {
+        width: 70vw;
+        font-size: 12px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .career-header {
+        width: 70vw;
+        font-size: 14px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .career-box p {
+        font-size: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .career-step {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .career-step p {
+        margin-top: -15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .career-tags , input[type="radio"] {
+        font-size: 12px;
+        transform: scale(1);
+    }
+}

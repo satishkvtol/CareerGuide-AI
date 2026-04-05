@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your-education</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="body-2">
+    <div class="navbar">
+      <i class="fa-solid fa-list-ol"></i>
+      Stage-1
+    </div>
+    <div class="main-items">
+      <h1>
+        Where are you right now?
+        <p>
+          This shapes the advice — your options and timeline are very different
+          at each stage.
+        </p>
+      </h1>
+    </div>
+    <div class="education-content">
+      <div class="class-10 box" data-stage="class-10">
+        <i class="fas fa-book"></i>
+        <h2>Class 10</h2>
+        <p>Explore your interests and strengths at this stage.</p>
+      </div>
+      <div class="class-12 box" data-stage="class-12">
+        <i class="fas fa-graduation-cap"></i>
+        <h2>Class 12</h2>
+        <p>Make informed decisions about your academic & career paths.</p>
+      </div>
+      <div class="after-graduation box" data-stage="after-graduation">
+        <i class="fas fa-user-graduate"></i>
+        <h2>After Graduation</h2>
+        <p>Navigate the next steps in your career journey with confidence.</p>
+      </div>
+    </div>
+    <div class="page-2-btn">
+      <a href="index.html" class="button-2" onclick="prevStep()"
+        ><i class="fas fa-arrow-left"></i>Back</a
+      >
+      <button class="main-btn" id="continueBtn" onclick="nextStep()">
+        Continue
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
